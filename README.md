@@ -17,4 +17,4 @@ Exploratory data analysis, feature correlation study, and **Multiple Linear Regr
 ## Author
 
 **Antony Jose**  
-GitHub: [@antonyjose681](https://github.com/antonyjose681)
+LinkedIn: [Antony Jose](https://www.linkedin.com/in/antony-jose-a66472134) · GitHub: [@antonyjose681](https://github.com/antonyjose681)
